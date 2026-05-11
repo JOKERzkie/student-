@@ -1,0 +1,190 @@
+/* Admin Dashboard Styles */
+.admin-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px;
+    min-height: 100vh;
+  }
+  
+  /* .admin-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    margin-bottom: 30px;
+    border-bottom: 1px solid var(--border-color);
+  }
+  
+  .welcome-text {
+    color: var(--light-text);
+    margin-right: 20px;
+  } */
+  
+  .admin-dashboard {
+    padding: 20px;
+  }
+  
+  /* Course Summary Boxes */
+  .course-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+  }
+  
+  .course-box {
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+  }
+  
+  .course-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+  }
+
+  
+  
+  .course-box h3 {
+    margin-bottom: 15px;
+    color: var(--primary-color);
+  }
+  
+  .course-box .count {
+    font-size: 36px;
+    font-weight: bold;
+  }
+  
+  /* Charts Section */
+  .charts-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+  }
+  
+  .chart-container {
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .chart-container h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--primary-color);
+  }
+  
+  .chart-wrapper {
+    height: 300px;
+    margin-bottom: 20px;
+    position: relative;
+  }
+  
+  /* Students Table Section */
+  .students-table-section {
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .students-table-section h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--primary-color);
+  }
+  
+  .table-container {
+    overflow-x: auto;
+    margin-bottom: 20px;
+  }
+  
+  .students-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+  }
+  
+  .students-table th,
+  .students-table td {
+    padding: 12px 15px;
+    text-align: center;
+    border: 1px solid var(--border-color);
+  }
+  
+  .students-table th {
+    background-color: var(--darker-bg);
+    color: var(--primary-color);
+  }
+  
+  .students-table tr:hover {
+    background-color: var(--hover-color);
+  }
+  
+  .total-row {
+    font-weight: bold;
+    background-color: var(--darker-bg);
+  }
+  
+  /* Settings Panel */
+  .settings-panel {
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .settings-panel h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--primary-color);
+  }
+  
+  .settings-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  /* Course List Page */
+  .course-list-page {
+    padding: 20px;
+  }
+  
+  .course-stats {
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 18px;
+  }
+  
+  .action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .charts-section {
+      grid-template-columns: 1fr;
+    }
+  
+    .settings-buttons {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .course-summary {
+      grid-template-columns: 1fr;
+    }
+  }
+  

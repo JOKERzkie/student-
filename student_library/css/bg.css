@@ -1,0 +1,312 @@
+/* SSTS — Gaming / HUD login theme */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --bg-deep: #050810;
+    --bg-panel: rgba(10, 16, 32, 0.88);
+    --cyan: #22d3ee;
+    --blue: #3b82f6;
+    --purple: #a855f7;
+    --text: #e8f4ff;
+    --text-dim: #94a3b8;
+    --line: rgba(56, 189, 248, 0.35);
+    --danger: #f43f5e;
+    --success: #22c55e;
+}
+
+body {
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    color: var(--text);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px 16px 40px;
+    background:
+        linear-gradient(180deg, rgba(5, 8, 16, 0.92), rgba(5, 8, 16, 0.97)),
+        url("../img/li.png") no-repeat center center fixed;
+    background-size: cover;
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background:
+        radial-gradient(ellipse 900px 500px at 50% -20%, rgba(59, 130, 246, 0.18), transparent 55%),
+        radial-gradient(ellipse 700px 400px at 100% 50%, rgba(168, 85, 247, 0.1), transparent 50%),
+        repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 2px,
+            rgba(34, 211, 238, 0.03) 2px,
+            rgba(34, 211, 238, 0.03) 4px
+        );
+    z-index: 0;
+}
+
+body > * {
+    position: relative;
+    z-index: 1;
+}
+
+.landing-header {
+    text-align: center;
+    max-width: 900px;
+    margin-bottom: 28px;
+}
+
+.landing-header .tag {
+    display: inline-block;
+    font-size: 0.7rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--cyan);
+    text-shadow: 0 0 12px rgba(34, 211, 238, 0.5);
+    margin-bottom: 10px;
+    padding: 6px 14px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background: rgba(8, 13, 25, 0.6);
+}
+
+h1 {
+    font-size: clamp(1.75rem, 5vw, 2.75rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    text-shadow: 0 0 24px rgba(59, 130, 246, 0.35), 0 0 40px rgba(34, 211, 238, 0.15);
+    background: linear-gradient(135deg, #fff 0%, #7dd3fc 45%, #a5b4fc 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+p.description {
+    text-align: center;
+    max-width: 640px;
+    margin: 14px auto 0;
+    font-size: 0.95rem;
+    color: var(--text-dim);
+    line-height: 1.55;
+}
+
+.main-container {
+    display: flex;
+    gap: 28px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    width: 100%;
+    max-width: 1040px;
+}
+
+.card {
+    position: relative;
+    width: 100%;
+    max-width: 340px;
+    min-height: 480px;
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 22px 22px 24px;
+    background: var(--bg-panel);
+    border: 1px solid var(--line);
+    box-shadow:
+        0 0 0 1px rgba(56, 189, 248, 0.08),
+        0 20px 50px rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(12px);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 14px;
+    pointer-events: none;
+    box-shadow: inset 0 0 40px rgba(34, 211, 238, 0.06);
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(34, 211, 238, 0.55);
+    box-shadow:
+        0 0 20px rgba(34, 211, 238, 0.2),
+        0 24px 56px rgba(0, 0, 0, 0.6);
+}
+
+.admin-card {
+    background:
+        linear-gradient(160deg, rgba(8, 13, 25, 0.92) 0%, rgba(15, 23, 42, 0.88) 100%),
+        url("../img/admin_bg.png") no-repeat center center;
+    background-size: cover;
+}
+
+.student-card {
+    background:
+        linear-gradient(160deg, rgba(8, 13, 25, 0.92) 0%, rgba(15, 23, 42, 0.88) 100%),
+        url("../img/student_bg.png") no-repeat center center;
+    background-size: cover;
+}
+
+.card h2 {
+    margin-bottom: 6px;
+    text-align: center;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #7dd3fc;
+    text-shadow: 0 0 14px rgba(59, 130, 246, 0.35);
+}
+
+.card p {
+    text-align: center;
+    margin-bottom: 12px;
+    font-size: 0.85rem;
+    color: var(--text-dim);
+    line-height: 1.45;
+}
+
+.card-image {
+    width: 100%;
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 8px;
+    filter: drop-shadow(0 0 12px rgba(34, 211, 238, 0.25));
+}
+
+.card-image img {
+    max-width: 85%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.form-group {
+    margin-bottom: 14px;
+    width: 100%;
+}
+
+label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #93c5fd;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 11px 12px;
+    font-size: 1rem;
+    border: 1px solid rgba(71, 85, 105, 0.8);
+    border-radius: 8px;
+    background: rgba(15, 23, 42, 0.85);
+    color: #f1f5f9;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input[type="text"]:hover,
+input[type="password"]:hover {
+    border-color: rgba(34, 211, 238, 0.45);
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: var(--cyan);
+    box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.15);
+}
+
+.error-message {
+    background: rgba(244, 63, 94, 0.12);
+    color: #fecdd3;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    text-align: center;
+    width: 100%;
+    font-size: 0.88rem;
+    border: 1px solid rgba(244, 63, 94, 0.35);
+}
+
+.message {
+    padding: 10px 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    text-align: center;
+    width: 100%;
+    font-size: 0.88rem;
+}
+
+.message.error {
+    background: rgba(244, 63, 94, 0.12);
+    color: #fecdd3;
+    border: 1px solid rgba(244, 63, 94, 0.35);
+}
+
+.message.success {
+    background: rgba(34, 197, 94, 0.12);
+    color: #bbf7d0;
+    border: 1px solid rgba(34, 197, 94, 0.35);
+}
+
+.submit-button {
+    width: 100%;
+    margin-top: 4px;
+}
+
+.button {
+    width: 100%;
+    background: linear-gradient(135deg, #0ea5e9, #2563eb);
+    color: #fff;
+    padding: 12px 20px;
+    border: 1px solid rgba(125, 211, 252, 0.4);
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    cursor: pointer;
+    position: relative;
+    z-index: 1;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 4px 16px rgba(37, 99, 235, 0.35);
+}
+
+.button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 0 18px rgba(14, 165, 233, 0.45), 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.button:active {
+    transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    .main-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        max-width: 100%;
+    }
+}

@@ -1,0 +1,378 @@
+/* Global Styles */
+:root {
+  --primary-color: #3498db;
+  --secondary-color: #2ecc71;
+  --danger-color: #e74c3c;
+  --warning-color: #f39c12;
+  --dark-bg: rgb(18, 18, 18);
+  --darker-bg: rgb(30, 30, 30);
+  --card-bg: rgb(40, 40, 40);
+  --light-text: #ecf0f1;
+  --border-color: #34495e;
+  --input-bg: rgb(45, 45, 45);
+  --hover-color: rgb(50, 50, 50);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--dark-bg);
+  color: var(--light-text);
+  line-height: 1.6;
+}
+
+.container {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1,
+h2,
+h3 {
+  margin-bottom: 20px;
+  color: var(--light-text);
+}
+
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #2980b9;
+}
+
+/* Button Styles */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #2980b9;
+}
+
+.btn-secondary {
+  background-color: var(--secondary-color);
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: #27ae60;
+}
+
+.btn-danger {
+  background-color: var(--danger-color);
+  color: white;
+}
+
+.btn-danger:hover {
+  background-color: #c0392b;
+}
+
+.btn-warning {
+  background-color: var(--warning-color);
+  color: white;
+}
+
+.btn-warning:hover {
+  background-color: #d35400;
+}
+
+/* Form Styles */
+.form-group {
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  background-color: var(--input-bg);
+  color: var(--light-text);
+  font-size: 16px;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="email"]:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+.form-button {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Homepage Styles */
+.main-title {
+  text-align: center;
+  margin: 30px 0;
+  font-size: 28px;
+}
+
+.about-section {
+  background-color: var(--darker-bg);
+  padding: 20px;
+  border-radius: 5px;
+  margin-bottom: 30px;
+  width: 100%;
+  text-align: center;
+}
+
+.about-section h2 {
+  margin-bottom: 10px;
+}
+
+.login-section {
+  background-color: var(--darker-bg);
+  padding: 20px;
+  border-radius: 5px;
+  margin-bottom: 30px;
+  width: 100%;
+}
+
+.login-section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.student-login {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.student-login a {
+  color: var(--primary-color);
+  font-size: 18px;
+}
+
+/* Feedback form styles */
+.feedback-form {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: var(--card-bg);
+  border-radius: 5px;
+}
+
+.feedback-form h3 {
+  margin-top: 0;
+  color: var(--primary-color);
+  margin-bottom: 15px;
+}
+
+.feedback-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  background-color: var(--input-bg);
+  color: var(--light-text);
+  font-size: 16px;
+  margin-bottom: 15px;
+  resize: vertical;
+}
+
+.feedback-form textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+/* Success and error messages */
+.success-message {
+  background-color: rgba(46, 204, 113, 0.2);
+  border: 1px solid #2ecc71;
+  color: #2ecc71;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.error-message {
+  background-color: rgba(231, 76, 60, 0.2);
+  border: 1px solid #e74c3c;
+  color: #e74c3c;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.warning-message {
+  background-color: rgba(243, 156, 18, 0.2);
+  border: 1px solid var(--warning-color);
+  color: var(--warning-color);
+  padding: 10px;
+  margin-top: 15px;
+  border-radius: 4px;
+}
+
+.highlight-link {
+  color: var(--warning-color);
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.highlight-link:hover {
+  color: #d35400;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    padding: 10px;
+  }
+
+  .main-title {
+    font-size: 24px;
+  }
+}
+
+/* Additional styles for other pages */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  margin-bottom: 30px;
+  border-bottom: 1px solid var(--border-color);
+  width: 100%;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-link {
+  color: var(--light-text);
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--primary-color);
+}
+
+.welcome-page {
+  width: 100%;
+}
+
+.welcome-content {
+  background-color: var(--darker-bg);
+  padding: 30px;
+  border-radius: 5px;
+  margin-bottom: 30px;
+}
+
+.welcome-title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: var(--primary-color);
+}
+
+.student-info {
+  margin-bottom: 30px;
+  padding: 20px;
+  background-color: var(--card-bg);
+  border-radius: 5px;
+}
+
+.feedback-form {
+  margin-top: 30px;
+}
+
+.feedback-form textarea {
+  min-height: 100px;
+  margin-bottom: 15px;
+}
+
+.radio-group {
+  display: flex;
+  gap: 20px;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.radio-label input {
+  margin-right: 8px;
+}
+
+/* Background animation */
+.background-animation {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.animated-element {
+  position: absolute;
+  border-radius: 50%;
+  background-color: rgba(52, 152, 219, 0.1);
+  animation: float 8s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(5deg);
+  }
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+}
